@@ -25,10 +25,10 @@
     - Zirui Zhang
     - Yang Liu
     - Chengzhi Mao
-  venue: "arXiv:2604.15529"
+  venue: "Advances in Neural Information Processing Systems (NeurIPS)"
   year: 2026
-  type: preprint
-  badge: { text: "Arxiv 2026", kind: arxiv }
+  type: peer-reviewed
+  badge: { text: "NeurIPS 2026", kind: normal }
   teaser: { src: "/images/lace_figure1b_v3.png", kind: image, fit: cover, pos: "top" }
   links:
     - { label: Paper, href: "https://arxiv.org/pdf/2604.15529" }
