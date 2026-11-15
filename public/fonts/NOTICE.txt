@@ -1,0 +1,31 @@
+Font sources and licensing
+
+Google Sans Display: Copyright 2015 Google LLC. All Rights Reserved.
+Licensed under the SIL Open Font License 1.1; see OFL-Google-Sans.txt.
+The Google Fonts maintainers confirmed the legacy Display family license update:
+https://github.com/google/fonts/issues/10193
+
+Lora: Copyright 2011 The Lora Project Authors (https://github.com/cyrealtype/Lora-Cyrillic), with Reserved Font Name "Lora".
+Licensed under the SIL Open Font License 1.1; see OFL-Lora.txt.
+
+The WOFF2 files are unchanged Google Fonts Latin subsets, matching the reviewed preview.
+
+google-sans-display-400-italic.woff2
+https://fonts.gstatic.com/s/googlesansdisplay/v23/ea8HacM9Wef3EJPWRrHjgE4B6CnlZxHVDvvNozfe.woff2
+SHA-256: 0f660095a4a39057b0fdb2793980cc89bb78739336e609f7b5afc78604907963
+
+google-sans-display-500-italic.woff2
+https://fonts.gstatic.com/s/googlesansdisplay/v23/ea8KacM9Wef3EJPWRrHjgE4B6CnlZxHVDvvFUBTLTrR5.woff2
+SHA-256: 4486f3e24aacc531835b35a56354a77bbfe910230f792aa57eaee53d85c7e092
+
+google-sans-display-400.woff2
+https://fonts.gstatic.com/s/googlesansdisplay/v23/ea8FacM9Wef3EJPWRrHjgE4B6CnlZxHVDv79oQ.woff2
+SHA-256: f58057664c0b52a2651be77978995feadcdb919703dd4727b3c321d8f18701a0
+
+google-sans-display-500.woff2
+https://fonts.gstatic.com/s/googlesansdisplay/v23/ea8IacM9Wef3EJPWRrHjgE4B6CnlZxHVBg3etBD7TA.woff2
+SHA-256: 535026ac1f01db42ff57eb18cb6c17dadf2c9e5852114a3fd2b568f5d4557107
+
+lora-400.woff2
+https://fonts.gstatic.com/s/lora/v37/0QI6MX1D_JOuGQbT0gvTJPa787weuxJBkq0.woff2
+SHA-256: ac079950fd9885261c0f73d9e87233f31b5427333ce0eb20e26c119458493c40

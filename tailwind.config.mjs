@@ -16,8 +16,8 @@ export default {
         },
       },
       fontFamily: {
-        sans: ['Mulish', 'Arial', 'system-ui', 'sans-serif'],
-        serif: ['"Times New Roman"', 'Times', 'serif'],
+        sans: ['"Google Sans Display"', 'Arial', 'system-ui', 'sans-serif'],
+        serif: ['Lora', 'Georgia', 'serif'],
       },
       letterSpacing: {
         tight2: '-0.01em',

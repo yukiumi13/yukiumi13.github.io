@@ -37,7 +37,7 @@ import LogoTile from './LogoTile.astro';
 
       <!-- Content column -->
       <div class="min-w-0 pt-0.5">
-        <h3 class="text-[1.05rem] font-semibold leading-snug">
+        <h3 class="text-[1.05rem] font-normal leading-snug">
           {e.institutionUrl ? (
             <a href={e.institutionUrl} class="text-ust-blue hover:text-ust-gold">
               {e.institution}
@@ -47,7 +47,7 @@ import LogoTile from './LogoTile.astro';
           )}
           {e.tag && (
             <span
-              class="ml-2 inline-block align-middle text-[10px] font-semibold uppercase
+              class="ml-2 inline-block align-middle text-[10px] font-medium uppercase
                      tracking-[0.15em] px-2 py-[3px] rounded-[2px] bg-ust-gold text-white"
             >
               {e.tag}

@@ -3,6 +3,7 @@
 # Order: newest first (chronological). CV still filters preprint vs peer-reviewed.
 
 - title: "Next Thoughts Are Distributions: Generative Autoregressive Reasoning in the Latent Space"
+  title_prefix: "Next Thoughts Are Distributions"
   authors:
     - { name: "Yang Li", me: true }
     - Yi Wang
@@ -19,7 +20,7 @@
     - { label: Paper, href: "https://arxiv.org/pdf/2609.33271v1" }
 
 - title: "LACE: Lattice Attention for Cross-thread Exploration"
-  title_italic: "LACE"
+  title_prefix: "LACE"
   authors:
     - { name: "Yang Li", me: true }
     - Zirui Zhang
@@ -34,7 +35,7 @@
     - { label: Paper, href: "https://arxiv.org/pdf/2604.15529" }
 
 - title: "APPLV: Adaptive Planner Parameter Learning from Vision-Language-Action Model"
-  title_italic: "APPLV"
+  title_prefix: "APPLV"
   authors:
     - Yuanjie Lu
     - Beichen Wang
@@ -52,7 +53,7 @@
     - { label: Paper, href: "https://arxiv.org/pdf/2603.08862" }
 
 - title: "UltraShape 1.0: High-Fidelity 3D Shape Generation via Scalable Geometric Refinement"
-  title_italic: "UltraShape 1.0"
+  title_prefix: "UltraShape 1.0"
   authors:
     - Tanghui Jia
     - Dongyu Yan
@@ -79,7 +80,7 @@
   cv_note: { label: website, href: "https://pku-yuangroup.github.io/UltraShape-1.0/" }
 
 - title: "StreamGS: Online Generalizable Gaussian Splatting Reconstruction for Unposed Image Streams"
-  title_italic: "StreamGS"
+  title_prefix: "StreamGS"
   authors:
     - { name: "Yang Li", me: true }
     - Jinglu Wang
@@ -97,7 +98,7 @@
     - { label: Paper, href: "https://arxiv.org/abs/2503.06235" }
 
 - title: "SEED-Story: Multimodal Long Story Generation with Large Language Model"
-  title_italic: "SEED-Story"
+  title_prefix: "SEED-Story"
   authors:
     - Shuai Yang
     - Yuying Ge
@@ -119,7 +120,7 @@
   cv_note: { label: code, href: "https://github.com/TencentARC/SEED-Story" }
 
 - title: "UVRM: A Scalable 3D Reconstruction Model from Unposed Videos"
-  title_italic: "UVRM"
+  title_prefix: "UVRM"
   authors:
     - Shiu-hong Kao
     - Xiao Li
@@ -139,7 +140,7 @@
   cv_note: { label: demo, href: "https://cse.hkust.edu.hk/~skao/src/uvrm_demo.mp4" }
 
 - title: "GNeRP: Gaussian guided Neural Reconstruction of Reflective Objects with Noisy Polarization Priors"
-  title_italic: "GNeRP"
+  title_prefix: "GNeRP"
   authors:
     - { name: "Yang Li", me: true }
     - Ruizheng Wu
@@ -173,7 +174,7 @@
     - { label: Code, href: "https://github.com/lijy373/CCLIS" }
 
 - title: "DCNet: Densely Connected Deep Convolutional Encoder Decoder Network for Nasopharyngeal Carcinoma Segmentation"
-  title_italic: "DCNet"
+  title_prefix: "DCNet"
   authors:
     - { name: "Yang Li", me: true }
     - Guanghui Han

@@ -61,8 +61,8 @@ const primaryHref = pub.links[0]?.href;
             <div class="text-[11px] uppercase tracking-[0.2em] text-ust-gold/90 mb-1">
               {pub.badge?.text ?? 'Preprint'}
             </div>
-            <div class="text-[15px] font-semibold leading-snug line-clamp-3">
-              {pub.titleItalic ?? pub.title.split(':')[0]}
+            <div class="text-[15px] font-medium leading-snug line-clamp-3">
+              {pub.titlePrefix ?? pub.title.split(':')[0]}
             </div>
           </div>
         </div>
@@ -73,14 +73,19 @@ const primaryHref = pub.links[0]?.href;
   <div class="lg:col-span-8 reveal reveal-left">
     {pub.badge && (
       <div class="mb-2">
-        <span class={`inline-block text-[10px] font-semibold uppercase tracking-[0.15em]
+        <span class={`inline-block text-[10px] font-medium uppercase tracking-[0.15em]
                        px-2 py-[3px] rounded-[2px] ${inlineBadgeClass}`}>
           {pub.badge.text}
         </span>
       </div>
     )}
-    <div class="text-[1.15rem] font-semibold text-neutral-900 leading-snug">
-      {pub.titleItalic && <i>{pub.titleItalic}</i>}{pub.title}
+    <div class="publication-title text-[1.15rem] font-medium text-neutral-900 leading-snug">
+      {pub.titlePrefix ? (
+        <>
+          <span class:list={['publication-prefix', { 'publication-prefix-long': pub.titlePrefix.split(/\s+/).length > 2 }]}><span>{pub.titlePrefix}</span><span class="publication-colon">:</span></span>{' '}
+          <span class="publication-description">{pub.titleDescription}</span>
+        </>
+      ) : pub.title}
     </div>
     <div class="text-[15px] mt-2 text-neutral-700" set:html={pub.authorsHtml}></div>
     <div class="text-[14px] italic mt-1 text-neutral-600" set:html={pub.venue}></div>

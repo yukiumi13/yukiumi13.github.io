@@ -1,9 +1,4 @@
-@import '@fontsource/mulish/300.css';
-@import '@fontsource/mulish/400.css';
-@import '@fontsource/mulish/500.css';
-@import '@fontsource/mulish/600.css';
-@import '@fontsource/mulish/700.css';
-@import '@fontsource/mulish/400-italic.css';
+@import './fonts.css';
 
 @tailwind base;
 @tailwind components;
@@ -25,7 +20,7 @@
     letter-spacing: -0.005em;
   }
   h1, h2, h3, h4 {
-    @apply font-semibold tracking-tight2;
+    @apply font-normal tracking-tight2;
     line-height: 1.2;
   }
   p {
@@ -43,10 +38,37 @@
   #brand { color: inherit; }
   #nav-links a:hover { @apply text-ust-gold; }
   #brand:hover { @apply text-ust-gold; }
-  b, strong { font-weight: 700; }
+  b, strong { font-weight: 500; }
 }
 
 @layer components {
+  .profile-name {
+    @apply font-serif font-normal;
+    font-size: 36px;
+    line-height: 1.15;
+    letter-spacing: 0;
+  }
+
+  .profile-nickname {
+    letter-spacing: 0.04em;
+  }
+
+  .publication-prefix {
+    color: #202124;
+    font-style: normal;
+    white-space: nowrap;
+  }
+  .publication-prefix-long {
+    white-space: normal;
+  }
+  .publication-colon {
+    margin-inline-start: 0.08em;
+    margin-inline-end: 0.18em;
+  }
+  .publication-description {
+    color: #5f6368;
+  }
+
   /* HKUST-style alternating rhythm: odd sections get light gray stripe */
   main > section:nth-of-type(2n+1) {
     background-color: #f4f4f4;
@@ -68,7 +90,7 @@
   }
 
   .section-heading {
-    @apply text-ust-blue font-semibold mt-10 mb-2 tracking-tight2 relative;
+    @apply text-ust-blue font-normal mt-10 mb-2 tracking-tight2 relative;
     font-size: 1.75rem;
     padding-left: 14px;
   }
@@ -103,7 +125,7 @@
   }
 
   .teaser-badge {
-    @apply absolute top-2 left-2 text-white text-[10px] font-semibold
+    @apply absolute top-2 left-2 text-white text-[10px] font-medium
            px-2 py-[3px] leading-none tracking-[0.12em] uppercase
            pointer-events-none rounded-[2px] shadow-sm
            backdrop-blur-sm;

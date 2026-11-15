@@ -63,7 +63,7 @@ const lastUpdated = new Date().toLocaleString('en-US', { month: 'short', year: '
           >
             <div class="flex items-center gap-2 mb-2 text-ust-blue">
               <i class="fa-solid fa-bullhorn text-[13px]"></i>
-              <span class="text-[11px] font-semibold uppercase tracking-[0.18em]">
+              <span class="text-[11px] font-medium uppercase tracking-[0.18em]">
                 Open Positions · Recruiting Interns
               </span>
             </div>
@@ -114,7 +114,7 @@ const lastUpdated = new Date().toLocaleString('en-US', { month: 'short', year: '
         </Section>
 
         <Section title="Professional Services" id="services">
-          <h3 class="italic pl-2 text-lg font-semibold mt-2">Conference Reviewer</h3>
+          <h3 class="italic pl-2 text-lg font-normal mt-2">Conference Reviewer</h3>
           <p class="ml-2 mt-2">
             {reviewerVenues.map((v, i) => (
               <>
@@ -124,7 +124,7 @@ const lastUpdated = new Date().toLocaleString('en-US', { month: 'short', year: '
             <span class="text-neutral-500"> · {reviewerYears}</span>
           </p>
 
-          <h3 class="italic pl-2 text-lg font-semibold mt-4">Teaching Assistant</h3>
+          <h3 class="italic pl-2 text-lg font-normal mt-4">Teaching Assistant</h3>
           <ul class="ml-2 mt-2 space-y-1">
             {teachingEntries.map((t) => (
               <li>
