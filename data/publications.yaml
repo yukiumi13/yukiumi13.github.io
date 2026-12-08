@@ -33,6 +33,7 @@
   teaser: { src: "/images/lace_figure1b_v3.png", kind: image, fit: cover, pos: "top" }
   links:
     - { label: Paper, href: "https://arxiv.org/pdf/2604.15529" }
+    - { label: Code, href: "https://github.com/yukiumi13/LACE" }
 
 - title: "APPLV: Adaptive Planner Parameter Learning from Vision-Language-Action Model"
   title_prefix: "APPLV"
