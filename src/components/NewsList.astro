@@ -1,10 +1,10 @@
 ---
 import { news } from '../data/news';
 ---
-<ul class="pl-4 space-y-2">
+<ul class="list-disc pl-6 space-y-1.5 marker:text-neutral-500">
   {news.map((n) => (
-    <li class="reveal text-[15px]">
-      • <b>{n.date}:</b>&nbsp;<span set:html={n.html} />
+    <li>
+      <b>{n.date}</b>: <span set:html={n.html} />
     </li>
   ))}
 </ul>

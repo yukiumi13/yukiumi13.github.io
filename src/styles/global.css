@@ -5,132 +5,142 @@
 @tailwind utilities;
 
 @layer base {
+  :root {
+    --ust-navy: #003C71;       /* HKUST blue (Pantone 2955 C) */
+    --ust-navy-deep: #002A50;
+    --ust-gold-ink: #8F6B1C;   /* gold for text: >= 4.5:1 on white */
+  }
   html {
     scroll-behavior: smooth;
+    scroll-padding-top: 60px;
     text-rendering: optimizeLegibility;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
   }
   body {
-    @apply text-[#1f2937] font-sans;
+    @apply font-sans;
+    color: #2b2b2b;
     background-color: #ffffff;
-    font-size: 16px;
-    line-height: 1.65;
+    font-size: 15px;
+    line-height: 1.55;
     font-weight: 400;
-    letter-spacing: -0.005em;
   }
   h1, h2, h3, h4 {
-    @apply font-normal tracking-tight2;
+    @apply font-medium;
+    color: #222;
     line-height: 1.2;
   }
   p {
-    margin-bottom: 0.6rem;
+    margin-bottom: 0.75rem;
   }
+  /* One blue across the site: links share the HKUST blue of the top bar; gold on hover. */
   a {
-    @apply text-ust-blue transition-colors duration-200;
+    color: var(--ust-navy);
     text-decoration: none;
   }
   a:hover {
-    @apply text-ust-gold;
+    color: var(--ust-gold-ink);
+    text-decoration: underline;
+    text-underline-offset: 3px;
   }
-  /* Navbar links: inherit color from parent UL so JS toggle works */
-  #nav-links a,
-  #brand { color: inherit; }
-  #nav-links a:hover { @apply text-ust-gold; }
-  #brand:hover { @apply text-ust-gold; }
   b, strong { font-weight: 500; }
 }
 
 @layer components {
+  /* Top bar: thin HKUST-blue bar; a deeper blue marks the active item */
+  .site-header {
+    background-color: var(--ust-navy);
+  }
+  .nav-brand {
+    @apply font-serif;
+    color: #fff;
+    font-size: 20px;
+  }
+  .nav-brand:hover {
+    color: #fff;
+    text-decoration: none;
+  }
+  .nav-link {
+    @apply h-full flex items-center px-2.5 sm:px-4;
+    color: rgba(255, 255, 255, 0.72);
+  }
+  .nav-link:hover {
+    color: #fff;
+    text-decoration: none;
+  }
+  .nav-link.is-active {
+    color: #fff;
+    background-color: var(--ust-navy-deep);
+  }
+
   .profile-name {
     @apply font-serif font-normal;
-    font-size: 36px;
-    line-height: 1.15;
-    letter-spacing: 0;
+    font-size: 34px;
+    line-height: 1.2;
+    color: #222;
   }
-
-  .profile-nickname {
-    letter-spacing: 0.04em;
+  .profile-name-zh {
+    display: inline-block;
+    height: 1.05em;
+    margin-right: 0.45em;
+    vertical-align: -0.2em;
+    color: #222;
   }
-
-  .publication-prefix {
-    color: #202124;
-    font-style: normal;
-    white-space: nowrap;
-  }
-  .publication-prefix-long {
-    white-space: normal;
-  }
-  .publication-colon {
-    margin-inline-start: 0.08em;
-    margin-inline-end: 0.18em;
-  }
-  .publication-description {
-    color: #5f6368;
-  }
-
-  /* HKUST-style alternating rhythm: odd sections get light gray stripe */
-  main > section:nth-of-type(2n+1) {
-    background-color: #f4f4f4;
-    border-radius: 10px;
-    padding: 1.5rem 1.75rem 1.75rem;
-    margin-block: 1.5rem;
-  }
-  main > section:nth-of-type(2n+1) > .section-heading {
-    @apply mt-0;
-  }
-  /* Experience section keeps a plain page background — the icon timeline is the visual structure. */
-  main > section#experiences {
-    background-color: transparent;
-    padding: 0;
-    margin-block: 0;
-  }
-  main > section#experiences > .section-heading {
-    @apply mt-10;
+  .profile-name-zh svg {
+    display: block;
+    height: 100%;
+    width: auto;
   }
 
   .section-heading {
-    @apply text-ust-blue font-normal mt-10 mb-2 tracking-tight2 relative;
-    font-size: 1.75rem;
-    padding-left: 14px;
+    font-size: 24px;
+    margin-bottom: 0.75rem;
   }
-  .section-heading::before {
-    content: '';
-    @apply absolute left-0 top-[0.3em] bottom-[0.3em] w-[4px] bg-ust-gold rounded-sm;
+  .section-heading-link {
+    margin-left: 0.25em;
+    font-size: 15px;
+    font-weight: 400;
   }
-  .section-rule {
-    @apply border-0 border-t border-neutral-300 mb-5;
-  }
-
-  .reveal {
-    opacity: 0;
-    transform: translateY(16px);
-    transition: opacity 600ms cubic-bezier(0.22, 1, 0.36, 1),
-                transform 600ms cubic-bezier(0.22, 1, 0.36, 1);
-    will-change: opacity, transform;
-  }
-  .reveal.reveal-left { transform: translateX(-24px); }
-  .reveal.reveal-right { transform: translateX(24px); }
-  .reveal.is-visible {
-    opacity: 1;
-    transform: translate(0, 0);
+  .subheading {
+    font-size: 15px;
+    font-style: italic;
+    font-weight: 400;
+    color: #555;
   }
 
-  @media (prefers-reduced-motion: reduce) {
-    .reveal {
-      opacity: 1;
-      transform: none;
-      transition: none;
-    }
+  .contact-card {
+    background-color: #f5f5f5;
+    border: 1px solid #e3e3e3;
+    border-radius: 4px;
+    box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.05);
+    padding: 18px 20px;
+    font-size: 14px;
+  }
+  .contact-heading {
+    font-size: 19px;
+    margin-bottom: 0.4rem;
+  }
+  .contact-label {
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #888;
   }
 
-  .teaser-badge {
-    @apply absolute top-2 left-2 text-white text-[10px] font-medium
-           px-2 py-[3px] leading-none tracking-[0.12em] uppercase
-           pointer-events-none rounded-[2px] shadow-sm
-           backdrop-blur-sm;
+  .publication-title {
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 1.35;
+    color: #222;
   }
-  .teaser-badge-normal    { background-color: rgba(0, 60, 113, 0.92); }
-  .teaser-badge-highlight { background-color: rgba(187, 140, 31, 0.95); }
-  .teaser-badge-arxiv     { background-color: rgba(179, 27, 27, 0.92); }
+  .publication-prefix {
+    color: #222;
+  }
+  .publication-description {
+    color: #444;
+  }
+  .author-me {
+    color: #222;
+  }
 }

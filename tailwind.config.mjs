@@ -8,11 +8,7 @@ export default {
     extend: {
       colors: {
         ust: {
-          blue: 'rgb(0, 60, 113)',
-          bluedark: 'rgb(0, 45, 85)',
-          gold: 'rgb(187, 140, 31)',
-          goldlight: 'rgb(212, 163, 41)',
-          arxiv: 'rgb(179, 27, 27)',
+          goldink: '#8F6B1C',  // HKUST gold for text: >= 4.5:1 on white
         },
       },
       fontFamily: {

@@ -32,7 +32,7 @@ const renderAuthors = (authors: AuthorRaw[]): string =>
   authors
     .map((a) => {
       if (typeof a === 'string') return a;
-      if (a.me) return `<span class="text-ust-goldlight">${a.name}</span>`;
+      if (a.me) return `<b class="author-me">${a.name}</b>`;
       return a.name;
     })
     .join(', ');

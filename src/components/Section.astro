@@ -6,10 +6,9 @@ interface Props {
 }
 const { id, title, titleHtml } = Astro.props;
 ---
-<section id={id} class="mt-8">
+<section id={id} class="pt-8">
   <h2 class="section-heading">
     {titleHtml ? <span set:html={titleHtml} /> : title}
   </h2>
-  <hr class="section-rule" />
   <slot />
 </section>

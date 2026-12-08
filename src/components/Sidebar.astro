@@ -1,45 +1,28 @@
 ---
+// Contact card in the style of a Bootstrap "well": shown in the right column
+// on desktop and inline under the biography on mobile.
 import { profile } from '../data/profile';
+
+const address = profile.affiliation.map((l) => l.replace(/[,.]\s*$/, ''));
 ---
-<aside class="lg:w-[300px] lg:shrink-0 lg:sticky lg:top-20 self-start">
-  <div class="text-left lg:text-left">
-    <div class="max-w-[280px] mx-auto lg:mx-0">
-      <img
-        src={profile.photo.src}
-        alt="Profile Photo"
-        class="w-full aspect-square object-cover object-[left_center] rounded-full"
-      />
-      <p class="italic text-neutral-500 text-sm text-center mt-2">
-        {profile.photo.caption}
-      </p>
-    </div>
-
-    <h1 class="profile-name mt-6 mb-1 text-ust-blue">
-      {profile.name} {profile.surname}
-    </h1>
-    <p class="profile-nickname mb-4 text-[15px] leading-snug text-neutral-500">
-      {profile.nickname}
-    </p>
-
-    <p class="text-[15px] leading-relaxed">
-      <b>{profile.title}</b><br />
-      {profile.affiliation.map((l) => <>{l}<br /></>)}
-      <br />
-      Email: <br />{profile.email}
-    </p>
-
-    <ul class="list-none p-0 mt-5 space-y-2">
-      {profile.links.map((l) => (
-        <li>
-          <a
-            href={l.href}
-            class="flex items-center gap-2 text-ust-blue hover:text-ust-gold"
-          >
-            <i class={`${l.icon} w-5 text-center`}></i>
-            <span>{l.label}</span>
-          </a>
-        </li>
-      ))}
-    </ul>
+<div class="contact-card">
+  <h3 class="contact-heading">Contact info</h3>
+  <div class="contact-label">Email</div>
+  <div>{profile.email}</div>
+  <div class="contact-label mt-3">Address</div>
+  <div class="italic">
+    {address.map((l) => <>{l}<br /></>)}
   </div>
-</aside>
+
+  <h3 class="contact-heading mt-6">Links</h3>
+  <ul class="list-none p-0 space-y-1.5">
+    {profile.links.map((l) => (
+      <li>
+        <a href={l.href} class="inline-flex items-center gap-2">
+          <i class={`${l.icon} w-4 text-center text-[13px]`}></i>
+          <span>{l.label}</span>
+        </a>
+      </li>
+    ))}
+  </ul>
+</div>
