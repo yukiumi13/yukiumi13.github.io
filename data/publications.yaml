@@ -17,10 +17,10 @@
     - Huishu Wang
     - Eric P. Xing
     - Hongyi Wang
-  venue: "arXiv:2609.34272"
-  year: 2026
-  type: preprint
-  badge: { text: "Arxiv 2026", kind: arxiv }
+  venue: "International Conference on Learning Representations (ICLR)"
+  year: 2027
+  type: peer-reviewed
+  badge: { text: "ICLR 2027", kind: normal }
   teaser: { src: "/images/gproj_teaser.png", kind: image, fit: contain }
   links:
     - { label: Paper, href: "https://arxiv.org/pdf/2609.34272" }
@@ -34,10 +34,10 @@
     - Yang Liu
     - Hao Wang
     - Chengzhi Mao
-  venue: "arXiv:2609.33271"
-  year: 2026
-  type: preprint
-  badge: { text: "Arxiv 2026", kind: arxiv }
+  venue: "International Conference on Learning Representations (ICLR)"
+  year: 2027
+  type: peer-reviewed
+  badge: { text: "ICLR 2027", kind: normal }
   teaser: { src: "/images/atf_teaser.png", kind: image, fit: cover, pos: "right" }
   links:
     - { label: Paper, href: "https://arxiv.org/pdf/2609.33271v1" }
