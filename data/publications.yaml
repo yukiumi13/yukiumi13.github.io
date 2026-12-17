@@ -2,6 +2,29 @@
 # Consumed by both src/data/publications.ts (website) and public/assets/liyang.typ (CV).
 # Order: newest first (chronological). CV still filters preprint vs peer-reviewed.
 
+- title: "Broken Symmetry in BF16 Attention: Why FlashAttention Gradients Blow Up Late in Training"
+  title_prefix: "Broken Symmetry in BF16 Attention"
+  authors:
+    - Junlin Chen
+    - Daize Dong
+    - Huanwei Di
+    - Haolong Jia
+    - Jiawei Wu
+    - Haotian Xie
+    - Mingkai Zheng
+    - { name: "Yang Li", me: true }
+    - Leshang Chen
+    - Huishu Wang
+    - Eric P. Xing
+    - Hongyi Wang
+  venue: "arXiv:2609.34272"
+  year: 2026
+  type: preprint
+  badge: { text: "Arxiv 2026", kind: arxiv }
+  teaser: { src: "/images/gproj_teaser.png", kind: image, fit: contain }
+  links:
+    - { label: Paper, href: "https://arxiv.org/pdf/2609.34272" }
+
 - title: "Next Thoughts Are Distributions: Generative Autoregressive Reasoning in the Latent Space"
   title_prefix: "Next Thoughts Are Distributions"
   authors:
