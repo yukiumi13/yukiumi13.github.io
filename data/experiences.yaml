@@ -25,9 +25,9 @@
   location: "New York, NY, US"
   start: "Jun 2026"
   end: "Present"
-  summary: "Working on latent language models for long-horizon agents."
+  summary: "Post-training agents to think and act over compressed latent memory at long horizons."
   details:
-    - "*Latent Language Models for Long-Horizon Agents:* Developing latent language modeling methods for long-horizon agentic reasoning and planning."
+    - "*Latent Memory for Long-Horizon Agents:* Post-training agents to think and act over compressed latent memory at long horizons."
   mentor:
     - { name: "Guangxing Han", url: "https://guangxinghan.github.io/" }
     - { name: "Saurabh Kumar", url: "https://szk9876.github.io/" }
